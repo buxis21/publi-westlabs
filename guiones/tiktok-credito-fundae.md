@@ -62,7 +62,7 @@ En la mayoría de empresas, lo que no se usa en el año se pierde. El crédito d
 
 En Westlabs hacemos la formación práctica y gestionamos toda la bonificación.
 
-Escribe FUNDAE en comentarios y te decimos cuánto crédito tienes.
+Escribe FUNDAE en comentarios y te explicamos cómo usarlo.
 
 #fundae #formacionbonificada #inteligenciaartificial #ia #empresas #pymes #rrhh #formacion
 
